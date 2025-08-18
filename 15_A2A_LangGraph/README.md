@@ -87,9 +87,19 @@ Do this by creating a Simple Agent that can make API calls to the 🤖Agent Node
 
 What are the core components of an `AgentCard`?
 
+The core components of an AgentCard are:
+- name, description, version: Basic identity information.
+- url: The endpoint where the A2A service can be reached.
+- capabilities: Specifies supported A2A features like streaming or pushNotifications.
+- defaultInputModes / defaultOutputModes: Default Media Types for the agent.
+- skills: A list of AgentSkill objects that the agent offers.
+
+
 ### ❓ Question #2:
 
 Why is A2A (and other such protocols) important in your own words?
+
+This protocol enables agents built on different platforms to work together, form complex workflows and solve complicate problems without sharing internal memory, tools, or proprietary logic. 
 
 ### 🚧 Advanced Build:
 
