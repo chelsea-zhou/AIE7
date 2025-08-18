@@ -11,6 +11,7 @@ from .models import get_openai_model
 __version__ = "0.1.0"
 __all__ = [
     "create_langgraph_agent",
+    "create_helpfulness_agent",
     "CacheBackedEmbeddings",
     "setup_llm_cache",
     "ProductionRAGChain",
